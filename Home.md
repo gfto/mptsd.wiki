@@ -207,7 +207,7 @@ start=1271055600
 duration=3600
 event=the day is wonderful
 sdescr=A women's talk show with hosts Iva and Bogi
-descr=123456789012345678901234567890123456789012345678901234567890xxxxxxyy
+descr=
 
 [btv-next]
 start=1271059200
