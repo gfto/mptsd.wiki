@@ -269,7 +269,7 @@ descr=
 start=1271059200
 duration=3600
 event=Some Other Event Information
-sdescr=
+sdescr=Some Information about the event
 descr=
 ```
 
