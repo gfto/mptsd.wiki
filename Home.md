@@ -108,7 +108,7 @@ transport_stream_id = 1
 
 [Channel1]
 service_id	= 1
-id			= btv
+id		= btv
 name		= bTV
 eit_mode	= 0 # 0 = ignore EIT data from input
 		# 1 = forward EIT data for the configured service, ignore any other EIT data
