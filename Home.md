@@ -2,7 +2,13 @@
 
 Below is my basic usage information page to assist with usage and shall be updated when improvements and feature available.
 
-**mptsd** is a versatile tool for MPEG TS multichannel multiplexing of individual spts => mpts. mptsd offering a wide range of features from server configuration to handling various output settings. This document provides an overview of all command-line options available as of 28-03-2024.
+**mptsd** is a versatile tool for MPEG TS multichannel multiplexing of individual SPTS => MPTS. (**S**ingle **P**rogram **T**ransport **S**tream) => (**M**ultiple **P**rogram **T**ransport **S**tream)
+
+[MPEG transport stream](https://en.wikipedia.org/wiki/MPEG_transport_stream)
+
+**mptsd** offering a wide range of features from server configuration to handling various output settings. 
+
+This document provides an overview of all command-line options available as of _28-03-2024_.
 
 ## Usage
 
@@ -35,6 +41,17 @@ Below is my basic usage information page to assist with usage and shall be updat
   - Mode 1: Move PCRs to their calculated place.
   - Mode 2: Rewrite PCRs using output bitrate.
   - Mode 3: Move PCRs and rewrite them.
+
+### Mode 3 Note:-
+**mptsd** provides the capability for exact PCR restamping, achievable by employing the `-m 3` option. This functionality is especially vital for hardware modulators that necessitate precise PCR values to function correctly. Given the importance of this feature for many cost-effective modulators, it is advised to always utilise the `-m 3` setting with them.
+
+Compatibility and performance testing of **mptsd** has successfully demonstrated its effective operation with the following modulators:
+
+- **Dektec DTE-3114**
+- **HiDes UT-100C**
+
+Employing the `-m 3` option ensures that **mptsd** meets the technical requirements needed for optimal functionality with these and potentially other hardware modulators.
+
 
 ### Other Settings
 - `-q`: Quiet mode.
