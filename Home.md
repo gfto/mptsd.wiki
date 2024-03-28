@@ -206,7 +206,7 @@ Configures EPG data sourcing and association for the multiplex.
 start=1271055600
 duration=3600
 event=the day is wonderful
-sdescr=A woman day talk show with hosts Iva and Bogi
+sdescr=A womans day talk show with hosts Iva and Bogi
 descr=
 
 [btv-next]
