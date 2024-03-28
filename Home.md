@@ -72,7 +72,7 @@ The global configuration file for mptsd, affecting server-wide settings.
 
 ### Key Sections:
 - **Global**: Set the network ID.
-- **Timeouts**: Controls the insertion times for needed PSI. 
+- **Timeouts**: Controls the insertion times for PSI tables. 
 
 
 ## Example:
@@ -100,8 +100,8 @@ stats = 1000    // No limits
 Defines channels and their source streams for the multiplex.
 
 ### Key Sections:
-- **Channel Definition**: Names, IDs, and source addresses for each channel.
-- **PID Mappings**: Custom mappings of PIDs from source to multiplex.
+- **Global**: Provider Name, Transport Stream ID.
+- **Channel(n)**: Service ID, ID, name, eit_mode, sources(n), lcn, lcn visible.
 
 ## Example:
 ```ini
