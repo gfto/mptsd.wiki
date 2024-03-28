@@ -332,8 +332,8 @@ transport_stream_id = 8
 frequency           = 0714,0000
 modulation          = 64-QAM
 symbol_rate         = 006,8750
-## Example command line
 ```
+## Example command line
 
 ```bash
 mptsd -m 3 -b 0.0.0.0 -O 224.0.0.1 -p 1234 -g ./somepath/mux/mptsd.conf -c ./somepath/mux/mptsd_channels.conf -e ./somepath/mux/mptsd_epg.conf -n ./somepath/mux/mptsd_nit.conf -i mysuper-mux
