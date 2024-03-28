@@ -278,9 +278,8 @@ descr=
 Manages the Network Information Table (NIT) for the digital television network.
 
 ### Key Sections:
-- **Network ID**: Unique identifier for the network.
-- **Transport Streams**: List of transport streams with identifiers.
-- **Network Descriptors**: Additional network metadata.
+- **Global**: network name, Transponder(n)
+- **Transponder(n)**: transport stream ID, frequency, modulation, symbol rate
 
 
 ## Example:
