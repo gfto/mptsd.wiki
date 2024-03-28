@@ -68,9 +68,29 @@ Employing the `-m 3` option ensures that **mptsd** meets the technical requireme
 The global configuration file for mptsd, affecting server-wide settings.
 
 ### Key Sections:
-- **General Settings**: Server ID, IP bindings, and network configurations.
-- **Logging**: Controls for logging level and output (console, syslog).
-- **Performance Tuning**: Parameters for optimizing server performance.
+- **Global**: Set the network ID.
+- **Timeouts**: Controls the insertion times for needed PSI. 
+
+
+## Example:
+
+```ini
+[Global]
+network_id=1
+
+[Timeouts]
+pat = 100       // Min:25 Max:500
+#cat = 200      // Min:25 Max:500       ** unused **
+pmt = 200       // Min:25 Max:500
+nit = 2000      // Min:25 Max:10000
+sdt = 500       // Min:25 Max:2000
+#bat = 5000     // Min:25 Max:10000     ** unused **
+eit = 1000      // Min:25 Max:2000
+#rst = 20000    // Min:25 Max: -        ** unused **
+tdt = 5000      // Min:25 Max:30000
+tot = 15000     // Min:25 Max:30000
+stats = 1000    // No limits
+```
 
 ## `mptsd_channels.conf`
 
@@ -79,6 +99,12 @@ Defines channels and their source streams for the multiplex.
 ### Key Sections:
 - **Channel Definition**: Names, IDs, and source addresses for each channel.
 - **PID Mappings**: Custom mappings of PIDs from source to multiplex.
+
+## Example:
+
+
+
+
 
 ## `mptsd_epg.conf`
 
