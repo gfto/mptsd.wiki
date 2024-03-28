@@ -278,7 +278,7 @@ descr=
 Manages the Network Information Table (NIT) for the digital television network.
 
 ### Key Sections:
-- **Global**: network name, Transponder(n)
+- **Global**: network name
 - **Transponder(n)**: transport stream ID, frequency, modulation, symbol rate
 
 
