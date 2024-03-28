@@ -61,8 +61,11 @@ Employing the `-m 3` option ensures that **mptsd** meets the technical requireme
 - `-E`: Write input file.
 - `-9`: Enable LCN support. Default: disabled.
 
-# mptsd Configuration Files Analysis
+## Example command line
 
+```bash
+mptsd -m 3 -b 0.0.0.0 -O 224.0.0.1 -p 1234 -g ./somepath/mux/mptsd.conf -c ./somepath/mux/mptsd_channels.conf -e ./somepath/mux/mptsd_epg.conf -n ./somepath/mux/mptsd_nit.conf -i mysuper-mux
+```
 ## `mptsd.conf`
 
 The global configuration file for mptsd, affecting server-wide settings.
@@ -333,8 +336,3 @@ frequency           = 0714,0000
 modulation          = 64-QAM
 symbol_rate         = 006,8750
 ```
-## Example command line
-
-```bash
-mptsd -m 3 -b 0.0.0.0 -O 224.0.0.1 -p 1234 -g ./somepath/mux/mptsd.conf -c ./somepath/mux/mptsd_channels.conf -e ./somepath/mux/mptsd_epg.conf -n ./somepath/mux/mptsd_nit.conf -i mysuper-mux
-
