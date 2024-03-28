@@ -44,6 +44,42 @@ Below is my basic usage information page to assist with usage and shall be updat
 - `-E`: Write input file.
 - `-9`: Enable LCN support. Default: disabled.
 
+# mptsd Configuration Files Analysis
+
+## `mptsd.conf`
+
+The global configuration file for mptsd, affecting server-wide settings.
+
+### Key Sections:
+- **General Settings**: Server ID, IP bindings, and network configurations.
+- **Logging**: Controls for logging level and output (console, syslog).
+- **Performance Tuning**: Parameters for optimizing server performance.
+
+## `mptsd_channels.conf`
+
+Defines channels and their source streams for the multiplex.
+
+### Key Sections:
+- **Channel Definition**: Names, IDs, and source addresses for each channel.
+- **PID Mappings**: Custom mappings of PIDs from source to multiplex.
+
+## `mptsd_epg.conf`
+
+Configures EPG data sourcing and association for the multiplex.
+
+### Key Sections:
+- **EPG Sources**: Methods and sources for acquiring EPG data.
+- **EPG Association**: Links EPG data to specific channels.
+
+## `mptsd_nit.conf`
+
+Manages the Network Information Table (NIT) for the digital television network.
+
+### Key Sections:
+- **Network ID**: Unique identifier for the network.
+- **Transport Streams**: List of transport streams with identifiers.
+- **Network Descriptors**: Additional network metadata.
+
 ## Example command line
 
 ```bash
