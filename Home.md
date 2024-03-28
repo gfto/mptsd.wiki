@@ -202,70 +202,70 @@ Configures EPG data sourcing and association for the multiplex.
 [btv-now]
 start=1271055600
 duration=3600
-event=Денят е прекрасен
-sdescr=женско токшоу с водещи Ива и Боги
+event=the day is wonderful
+sdescr=A women's talk show with hosts Iva and Bogi
 descr=123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890xxxxxxyy
 
 [btv-next]
 start=1271059200
 duration=3600
-event=Вятър от долината
-sdescr=сериал, еп. 69
+event=Wind from the valley
+sdescr=series, еп. 69
 descr=
 
 [kanal1-now]
 start=1271056500
 duration=2700
-event=Дързост и красота
-sdescr=тв филм /2477 епизод/
+event=Bold and the Beautiful
+sdescr=tv movie /2477 episodes/
 descr=
 
 [kanal1-next]
 start=1271059200
 duration=2700
-event=Жените с Марта Вачкова /токшоу/
+event=Women with Marta Vachkova /talk show/
 sdescr=
 descr=
 
 [novatv-now]
 start=1271052900
 duration=8100
-event=На кафе
-sdescr=предаване на НТВ
+event=For coffee
+sdescr=broadcast on NTV
 descr=
 
 [novatv-next]
 start=1271061000
 duration=5400
-event=Къщата на парите
-sdescr=забавно предаване на НТВ
+event=The house of money
+sdescr=a fun show on NTV
 descr=
 
 [tv2-now]
 start=1271055600
 duration=3600
-event=Антракт
+event=Intermission
 sdescr=
 descr=
 
 [tv2-next]
 start=1271059200
 duration=7200
-event=Парола. Риба меч
-sdescr=криминален с Джон Траволта, Холи Бери
+event=Password. Fish match
+sdescr=criminal with John Travolta, Holy Berry
 descr=
 
 [ngc-now]
 start=1271055600
 duration=3600
-event=Невероятната мечка
+event=The incredible bear
 sdescr=
 descr=
 
 [ngc-next]
 start=1271059200
 duration=3600
-event=Some Event Information
+event=Some Other Event Information
 sdescr=
 descr=
 ```
