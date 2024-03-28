@@ -185,7 +185,8 @@ name		= "BG Radio"
 radio		= yes
 source1		= http://signal-server/stb/bgradio.mpg
 lcn			= 202
-lcn_visible	= yes```
+lcn_visible	= yes
+```
 
 ## `mptsd_epg.conf`
 
